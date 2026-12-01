@@ -1,4 +1,5 @@
 class Solution:
+    # https://leetcode.com/problems/minimum-size-subarray-in-infinite-array/submissions/2207241404
     def minSizeSubarray(self, nums: List[int], target: int) -> int:
         sumn = sum(nums)
         n = len(nums)
